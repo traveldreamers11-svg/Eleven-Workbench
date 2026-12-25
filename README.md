@@ -1,5 +1,7 @@
 # Eleven·工作台
 
+[![License: AGPL-3.0-or-later](https://img.shields.io/badge/license-AGPL--3.0--or--later-216178)](LICENSE) · [授权范围与第三方声明](LICENSING.md)
+
 面向个人创作者的 Windows 单机自媒体运营工具。用同一份工作计划跟踪选题、制作、发布和复盘，日常工作可以离线完成。
 
 [下载 Windows x64 版](https://github.com/traveldreamers11-svg/Eleven-Workbench/releases/latest/download/Eleven-Workbench-Windows-x64.zip) · [版本记录](https://github.com/traveldreamers11-svg/Eleven-Workbench/releases) · [使用说明](Eleven·工作台/使用说明.txt) · [液态玻璃预览](docs/glass.png)
@@ -59,3 +61,9 @@ $id = [guid]::NewGuid().ToString("N")
 ```
 
 当前桌面程序源码位于 [eleven](eleven/)。[src](src/) 保留早期单文件原型，配套的[功能需求](功能需求.md)与[案例调研](案例调研.md)记录了最初的方案及取舍。当前版本功能以桌面程序和使用说明为准。
+
+## 开源许可
+
+本项目的原创软件采用 [GNU AGPL 第 3 版或任何后续版本](LICENSE)（`AGPL-3.0-or-later`），允许个人使用、修改和商用。分发程序时请遵守相应的源码提供义务。若修改后通过网络向用户提供交互服务，须按第 13 条向这些用户显著提供免费获取该版本对应源码的途径。
+
+WebView2 组件、外部工具和历史背景素材有独立的授权边界。重新打包前请阅读[许可范围与分发说明](LICENSING.md)。

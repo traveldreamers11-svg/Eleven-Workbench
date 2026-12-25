@@ -1,0 +1,46 @@
+# Local data and credentials
+.env
+.env.*
+*.sqlite*
+*.db
+*.db-*
+*.log
+*.bak
+*.tmp
+*.pem
+*.pfx
+*.key
+*.csv
+Backups/
+Dispatch/
+WebView/
+ElevenDesk/
+Eleven-mine-*.json
+Eleven-demo-*.json
+
+# Builds and local test output
+*.zip
+*.exe
+/验证/
+/eleven/app.html
+/eleven/Eleven.ico
+/Eleven·工作台/*
+!/Eleven·工作台/使用说明.txt
+!/Eleven·工作台/WebView2-LICENSE.txt
+!/Eleven·工作台/WebView2-NOTICE.txt
+!/Eleven·工作台/Microsoft.Web.WebView2.Core.dll
+!/Eleven·工作台/Microsoft.Web.WebView2.WinForms.dll
+!/Eleven·工作台/WebView2Loader.dll
+
+# Generated HTML from the early prototype
+/自媒体运营工作台.html
+/工作台案例与功能取舍.html
+/需求说明书.html
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
